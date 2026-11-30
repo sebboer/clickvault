@@ -17,9 +17,9 @@ ignore = [
     # migration, issue #34).
     { id = "RUSTSEC-2026-0194", reason = "transitive via rust-s3 ^0.38; fix is semver-incompatible upstream" },
     { id = "RUSTSEC-2026-0195", reason = "transitive via rust-s3 ^0.38; fix is semver-incompatible upstream" },
-    # paste is archived/unmaintained. Compile-time proc-macro only, pulled in
-    # transitively by the clickhouse crate.
-    { id = "RUSTSEC-2024-0436", reason = "compile-time proc-macro, transitive via clickhouse" },
+    # chrono is flagged unmaintained (no fixed version exists). Not a
+    # vulnerability; used directly for timestamps. Revisit by migrating to jiff.
+    { id = "RUSTSEC-2026-0543", reason = "unmaintained, no known vulnerability; jiff migration pending" },
 ]
 
 [licenses]
